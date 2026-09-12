@@ -46,6 +46,10 @@ redirect_from:
     <h2>Ready to Book a Project?</h2>
     <p>Send an email to <a href="mailto:{{ site.email }}">{{ site.email }}</a> to inquire about my availability and see if I'd be a good fit for you!</p>
   </div>
+
+  <div class="service-crosslink">
+    <p>Interested in another service? Take a look at <a href="{{ '/services/copy-editing/' | relative_url }}">copy editing</a> or <a href="{{ '/services/beta-reading/' | relative_url }}">beta reading</a>.</p>
+  </div>
 </div>
 
 <script type="application/ld+json">

@@ -437,6 +437,18 @@ h2.section-title {
 }
 .faq-item a:hover { color: #5c747f; }
 
+.page-content .service-crosslink {
+  background: #e0e4e6;
+  border-radius: 6px;
+  padding: 18px 22px;
+  margin-top: 16px;
+  text-align: center;
+}
+.page-content .service-crosslink p {
+  margin: 0;
+  color: #243138;
+}
+
 /* ---- 404 ---- */
 .not-found-art {
   display: block;
