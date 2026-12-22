@@ -415,14 +415,14 @@ proofreads:
     amazon: "https://www.amazon.com/dp/B0F1ZBY572"
     added: "2026-08-27"
   - image: /assets/images/portfolio/proofreads/proof-45.jpg
-    width: 318
+    width: 320
     height: 480
     title: "Lola & the Millionaires: Part One"
     author: "Kathryn Moon"
     amazon: "https://www.amazon.com/dp/B088NHWXJF"
     added: "2026-12-22"
   - image: /assets/images/portfolio/proofreads/proof-48.jpg
-    width: 332
+    width: 320
     height: 480
     title: "Faith & the Dead End Devils"
     author: "Kathryn Moon"
@@ -463,6 +463,13 @@ proofreads:
     author: "Ivy Asher"
     amazon: "https://www.amazon.com/dp/B0G2N41TK5"
     added: "2026-08-27"
+  - image: /assets/images/portfolio/proofreads/proof-41.jpg
+    width: 319
+    height: 480
+    title: "Hearts Still Bound & Broken"
+    author: "Piper J. Drake"
+    amazon: "https://www.amazon.com/dp/B0H2FTRV4H"
+    added: "2026-12-22"
   - image: /assets/images/portfolio/proofreads/proof-13.jpg
     width: 326
     height: 480
@@ -527,7 +534,7 @@ proofreads:
     amazon: "https://www.amazon.com/dp/B088C4J7CH"
     added: "2026-12-22"
   - image: /assets/images/portfolio/proofreads/proof-47.jpg
-    width: 332
+    width: 320
     height: 480
     title: "Bad Alpha"
     author: "Kathryn Moon"
@@ -548,7 +555,7 @@ proofreads:
     amazon: "https://www.amazon.com/gp/product/B0CXP1WGMJ"
     added: "2026-08-27"
   - image: /assets/images/portfolio/proofreads/proof-46.jpg
-    width: 318
+    width: 320
     height: 480
     title: "Lola & the Millionaires: Part Two"
     author: "Kathryn Moon"
